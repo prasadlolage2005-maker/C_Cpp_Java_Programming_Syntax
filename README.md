@@ -1,4 +1,4 @@
-<h1 align="center">⚡ Prasad Lolage</h1>
+<h1 align="center"> Prasad Lolage</h1>
 
 <h3 align="center">💻 Aspiring Java Backend Developer</h3>
 
