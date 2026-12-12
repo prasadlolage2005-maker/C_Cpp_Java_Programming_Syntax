@@ -1,6 +1,6 @@
 <h1 align="center"> Prasad Lolage</h1>
 
-<h3 align="center">💻 Aspiring Java Backend Developer</h3>
+<h3 align="center">💻  Backend Developer</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&pause=1000&color=39FF14&center=true&vCenter=true&width=450&lines=Code.+Learn.+Repeat.;Building+My+Future+with+Java+%E2%98%95" />
